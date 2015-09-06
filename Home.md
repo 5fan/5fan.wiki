@@ -12,4 +12,5 @@
 
 ####明慧期刊在线阅读
 <a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="150" height="200"></a>
+<a href="https://github.com/znianw/truth/issues/8"><img src="https://cloud.githubusercontent.com/assets/13546896/9707118/7858a1d0-54cc-11e5-8ff1-83ab7e3eeec4.jpg" width="150" height="200"></a>
 <a href="https://github.com/znianw/truth/issues/5"><img src="https://cloud.githubusercontent.com/assets/13546896/9702345/8f0a3160-5426-11e5-8010-8692dc8998b0.jpg" width="150" height="200"></a>
