@@ -11,6 +11,6 @@
 <a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/9559346/7cc2bd7a-4dcc-11e5-922a-8a36d2b12730.jpg" width="300"  height="120"  hspace= 15></a>
 
 ####明慧期刊在线阅读
-<a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="180" height="240"></a>
-<a href="https://github.com/znianw/truth/issues/8"><img src="https://cloud.githubusercontent.com/assets/13546896/9707203/97c9f48c-54cd-11e5-8c82-83b4f382e2b9.jpg" width="180" height="240"></a>
-<a href="https://github.com/znianw/truth/issues/5"><img src="https://cloud.githubusercontent.com/assets/13546896/9702345/8f0a3160-5426-11e5-8010-8692dc8998b0.jpg" width="180" height="240"></a>
+<a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
+<a href="https://github.com/znianw/truth/issues/8"><img src="https://cloud.githubusercontent.com/assets/13546896/9707203/97c9f48c-54cd-11e5-8c82-83b4f382e2b9.jpg" width="210" height="280"></a>
+<a href="https://github.com/znianw/truth/issues/5"><img src="https://cloud.githubusercontent.com/assets/13546896/9702345/8f0a3160-5426-11e5-8010-8692dc8998b0.jpg" width="210" height="280"></a>
