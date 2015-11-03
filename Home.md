@@ -19,3 +19,8 @@
 <a href="https://github.com/znianw/truth/issues/8"><img src="https://cloud.githubusercontent.com/assets/13546896/9707203/97c9f48c-54cd-11e5-8c82-83b4f382e2b9.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/5"><img src="https://cloud.githubusercontent.com/assets/13546896/9702345/8f0a3160-5426-11e5-8010-8692dc8998b0.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/10"><img src="https://cloud.githubusercontent.com/assets/13546896/9804747/305f639c-57ff-11e5-834a-82040ac29a93.jpg" width="210" height="280"></a>
+<hr></hr>
+
+####持续翻墙方法
+- 收藏本站  `http://Git.io/88`
+- 邮箱索取 `51@555111.info` 发送一封任意主题的空白信至该邮箱，即可收到最新版翻墙软件。若使用国内邮箱无法收到回信，请用海外邮箱再试一次，肯定能收到。
