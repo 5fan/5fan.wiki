@@ -6,7 +6,8 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60"></a></p>
 ####精彩纪录片免费在线观看
 若链接失效，请致信zn.truth@gmail.com提醒我们更新。
-<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10860425/389478a2-7f3e-11e5-9f12-c7b910f74d9c.jpg" width="624"  height="278"></a>
+<a href="http://pan.baidu.com/s/1ntmxV9v" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10900304/0754f1ac-81ac-11e5-935a-85b18fe35af2.jpg" width="624"  height="250"></a>
+<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
 <a href="http://50.23.99.224/index.html" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10779188/af07689c-7d03-11e5-8034-0fa4e365b837.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10779254/9a62c6f6-7d04-11e5-816f-d0f05f53bb01.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/9559326/0e1dcbf8-4dcc-11e5-97d1-5ba21e49e5da.jpg" width="310"  height="124"></a>
