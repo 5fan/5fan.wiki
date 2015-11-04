@@ -7,12 +7,12 @@
 ####精彩纪录片免费在线观看
 若链接失效，请致信zn.truth@gmail.com提醒我们更新。
 <a href="http://pan.baidu.com/s/1ntmxV9v" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="624"  height="307"></a>
-<a href="http://pan.baidu.com/s/1bnnyzbL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10947810/4564dd16-82f8-11e5-85e8-8f8f1e3f1f2e.jpg" width="624"  height="301"></a>
 <a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
+<a href="http://pan.baidu.com/s/1bnnyzbL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10947924/e6d7395a-82f8-11e5-9095-e5f180437388.jpg" width="624"  height="271"></a>
 <a href="http://50.23.99.224/index.html" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10779188/af07689c-7d03-11e5-8034-0fa4e365b837.jpg" width="310"  height="67"></a>
-<a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10779254/9a62c6f6-7d04-11e5-816f-d0f05f53bb01.jpg" width="310"  height="67"></a>
-<a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/9559326/0e1dcbf8-4dcc-11e5-97d1-5ba21e49e5da.jpg" width="310"  height="124"></a>
-<a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/9559346/7cc2bd7a-4dcc-11e5-922a-8a36d2b12730.jpg" width="310"  height="124"></a>
+<a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863957/0056d054-7fb4-11e5-8b38-57297d8ef2c2.jpg" width="310"  height="67"></a>
+<a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/10863941/65405180-7fb3-11e5-8c20-34dcaf310576.jpg" width="310"  height="124"></a>
+<a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863940/64982c58-7fb3-11e5-9f0b-ed0013d70096.jpg" width="310"  height="124"></a>
 ####明慧期刊在线阅读
 <a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/9"><img src="https://cloud.githubusercontent.com/assets/13546896/9804481/07ca9120-57fc-11e5-9134-fa984cce4ef8.jpg" width="210" height="280"></a>
