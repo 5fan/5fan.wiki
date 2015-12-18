@@ -24,10 +24,10 @@
 <a href="https://github.com/znianw/truth/issues/10"><img src="https://cloud.githubusercontent.com/assets/13546896/9804747/305f639c-57ff-11e5-834a-82040ac29a93.jpg" width="210" height="280"></a>
 <hr></hr>
 ####《新纪元周刊》下载（百度盘）
-<a href="http://pan.baidu.com/s/1kUyvywn"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1hqWHlVA"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1nun1X9Z"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1bdFaxg"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1kUyvywn"><img src="https://cloud.githubusercontent.com/assets/13546896/11887653/62b59c7e-a504-11e5-8ddb-96ac9a97a59d.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1hqWHlVA"><img src="https://cloud.githubusercontent.com/assets/13546896/11887654/62c2179c-a504-11e5-8c9a-83e5334fa06e.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1nun1X9Z"><img src="https://cloud.githubusercontent.com/assets/13546896/11887655/62c342ac-a504-11e5-891a-35f2384c6d4a.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1bdFaxg"><img src="https://cloud.githubusercontent.com/assets/13546896/11887656/62c48c02-a504-11e5-90a1-c1193266d3ec.jpg" width="210" height="280"></a>
 ####持续翻墙方法
 - 收藏本站  `http://Git.io/51`
 - 邮箱索取 `51@555111.info` 发送一封任意主题的空白信至该邮箱，即可收到最新版翻墙软件。若使用国内邮箱无法收到回信，请用海外邮箱再试一次，肯定能收到。
