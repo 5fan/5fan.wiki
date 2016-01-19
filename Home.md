@@ -16,13 +16,13 @@
 <a href="http://pan.baidu.com/s/1mgHyl5m" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863957/0056d054-7fb4-11e5-8b38-57297d8ef2c2.jpg" width="310"  height="67"></a>
 <a href="http://pan.baidu.com/s/1nt4Aanf"><img src="https://cloud.githubusercontent.com/assets/13546896/10863941/65405180-7fb3-11e5-8c20-34dcaf310576.jpg" width="310"  height="124"></a>
 <a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863940/64982c58-7fb3-11e5-9f0b-ed0013d70096.jpg" width="310"  height="124"></a>
-####《新纪元周刊》下载（百度盘）
+####▶《新纪元周刊》在线阅读（百度盘）
+<a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1gdOgMPH"><img src="https://cloud.githubusercontent.com/assets/13546896/12409044/87247956-be34-11e5-86fa-0ad6420b1f7c.jpg" width="210" height="280"></a>
+<a href="http://pan.baidu.com/s/1bnZKhOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409043/87224046-be34-11e5-9adc-a2c7a81825f6.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1dEpMeDb"><img src="https://cloud.githubusercontent.com/assets/13546896/12012776/1f41da22-acd2-11e5-8224-134942fd0501.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1qWXMNW4"><img src="https://cloud.githubusercontent.com/assets/13546896/11888429/80e93708-a50b-11e5-9238-8ea165c275cc.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1nuhwuIP"><img src="https://cloud.githubusercontent.com/assets/13546896/11887656/62c48c02-a504-11e5-90a1-c1193266d3ec.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1nun1X9Z"><img src="https://cloud.githubusercontent.com/assets/13546896/11887655/62c342ac-a504-11e5-891a-35f2384c6d4a.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1hqWHlVA"><img src="https://cloud.githubusercontent.com/assets/13546896/11887654/62c2179c-a504-11e5-8c9a-83e5334fa06e.jpg" width="210" height="280"></a>
-<a href="http://pan.baidu.com/s/1kUyvywn"><img src="https://cloud.githubusercontent.com/assets/13546896/11887653/62b59c7e-a504-11e5-8ddb-96ac9a97a59d.jpg" width="210" height="280"></a>
 ####明慧期刊在线阅读
 <a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/9"><img src="https://cloud.githubusercontent.com/assets/13546896/9804481/07ca9120-57fc-11e5-9134-fa984cce4ef8.jpg" width="210" height="280"></a>
