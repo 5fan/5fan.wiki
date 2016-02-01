@@ -16,7 +16,6 @@
 <a href="http://pan.baidu.com/s/1bnZKhOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409043/87224046-be34-11e5-9adc-a2c7a81825f6.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1dEpMeDb"><img src="https://cloud.githubusercontent.com/assets/13546896/12012776/1f41da22-acd2-11e5-8224-134942fd0501.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1qWXMNW4"><img src="https://cloud.githubusercontent.com/assets/13546896/11888429/80e93708-a50b-11e5-9238-8ea165c275cc.jpg" width="210" height="280"></a>
-<hr></hr>
 ####明慧期刊在线阅读
 <a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/9"><img src="https://cloud.githubusercontent.com/assets/13546896/9804481/07ca9120-57fc-11e5-9134-fa984cce4ef8.jpg" width="210" height="280"></a>
