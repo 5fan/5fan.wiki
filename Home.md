@@ -16,6 +16,14 @@
 <a href="http://pan.baidu.com/s/1bnZKhOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409043/87224046-be34-11e5-9adc-a2c7a81825f6.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1dEpMeDb"><img src="https://cloud.githubusercontent.com/assets/13546896/12012776/1f41da22-acd2-11e5-8224-134942fd0501.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1qWXMNW4"><img src="https://cloud.githubusercontent.com/assets/13546896/11888429/80e93708-a50b-11e5-9238-8ea165c275cc.jpg" width="210" height="280"></a>
+<hr></hr>
+####明慧期刊在线阅读
+<a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
+<a href="https://github.com/znianw/truth/issues/9"><img src="https://cloud.githubusercontent.com/assets/13546896/9804481/07ca9120-57fc-11e5-9134-fa984cce4ef8.jpg" width="210" height="280"></a>
+<a href="https://github.com/znianw/truth/issues/11"><img src="https://cloud.githubusercontent.com/assets/13546896/9832927/7d662ac6-5954-11e5-9fa1-40bcf79b3d51.jpg" width="210" height="280"></a>
+<a href="https://github.com/znianw/truth/issues/8"><img src="https://cloud.githubusercontent.com/assets/13546896/9707203/97c9f48c-54cd-11e5-8c82-83b4f382e2b9.jpg" width="210" height="280"></a>
+<a href="https://github.com/znianw/truth/issues/5"><img src="https://cloud.githubusercontent.com/assets/13546896/9702345/8f0a3160-5426-11e5-8010-8692dc8998b0.jpg" width="210" height="280"></a>
+<a href="https://github.com/znianw/truth/issues/10"><img src="https://cloud.githubusercontent.com/assets/13546896/9804747/305f639c-57ff-11e5-834a-82040ac29a93.jpg" width="210" height="280"></a>
 #### ▶ 禁闻快览
 #####[【完整版】江泽民的贪腐治军](https://github.com/znianw/video/issues/17)
 #####[【完整版】“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8)
@@ -32,14 +40,6 @@
 #### ▶ 精彩禁片在线观看
 <a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
 <a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="624"  height="228"></a>
-<hr></hr>
-####明慧期刊在线阅读
-<a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
-<a href="https://github.com/znianw/truth/issues/9"><img src="https://cloud.githubusercontent.com/assets/13546896/9804481/07ca9120-57fc-11e5-9134-fa984cce4ef8.jpg" width="210" height="280"></a>
-<a href="https://github.com/znianw/truth/issues/11"><img src="https://cloud.githubusercontent.com/assets/13546896/9832927/7d662ac6-5954-11e5-9fa1-40bcf79b3d51.jpg" width="210" height="280"></a>
-<a href="https://github.com/znianw/truth/issues/8"><img src="https://cloud.githubusercontent.com/assets/13546896/9707203/97c9f48c-54cd-11e5-8c82-83b4f382e2b9.jpg" width="210" height="280"></a>
-<a href="https://github.com/znianw/truth/issues/5"><img src="https://cloud.githubusercontent.com/assets/13546896/9702345/8f0a3160-5426-11e5-8010-8692dc8998b0.jpg" width="210" height="280"></a>
-<a href="https://github.com/znianw/truth/issues/10"><img src="https://cloud.githubusercontent.com/assets/13546896/9804747/305f639c-57ff-11e5-834a-82040ac29a93.jpg" width="210" height="280"></a>
 <hr></hr>
 #### 持续翻墙方法
 - 收藏本站  `http://Git.io/51`
