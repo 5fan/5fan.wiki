@@ -34,7 +34,7 @@
 #####[【真相特刊】毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/video/issues/16)
 <hr></hr>
 #### ▶ 更多精彩禁片请访问「网门」
-<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
+<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="639"></a>
 <hr></hr>
 #### 持续翻墙方法
 - 收藏本站  `http://Git.io/51`
