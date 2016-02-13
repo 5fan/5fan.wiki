@@ -8,6 +8,7 @@
 #### ▶ 經典禁片（百度盤）
 <a href="http://pan.baidu.com/s/1sjVJh3f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="http://pan.baidu.com/s/1nt7rZVr" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12541266/c2dfaa26-c2e2-11e5-91ec-4d8cc37f8173.jpg" width="317"></a>
+<a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="624"  height="228"></a>
 ####▶《新纪元周刊》在线阅读（百度盘 | 1月20日更新）
 <a href="http://pan.baidu.com/s/1nungbXJ"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1eRmA5ME"><img src="https://cloud.githubusercontent.com/assets/13546896/12707437/72183f60-c862-11e5-843f-1a03543b0ff7.jpg" width="210" height="280"></a>
@@ -34,7 +35,6 @@
 <hr></hr>
 #### ▶ 精彩禁片在线观看
 <a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="624"  height="278"></a>
-<a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="624"  height="228"></a>
 <hr></hr>
 #### 持续翻墙方法
 - 收藏本站  `http://Git.io/51`
