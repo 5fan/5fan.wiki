@@ -13,7 +13,7 @@
 <a href="http://pan.baidu.com/s/1nungbXJ"><img src="https://cloud.githubusercontent.com/assets/13546896/12987628/e88642da-d0ca-11e5-8b5e-e23b2381b7f3.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1eRmA5ME"><img src="https://cloud.githubusercontent.com/assets/13546896/12707437/72183f60-c862-11e5-843f-1a03543b0ff7.jpg" width="210" height="280"></a>
 <a href="http://pan.baidu.com/s/1pK5jIOF"><img src="https://cloud.githubusercontent.com/assets/13546896/12409045/872c525c-be34-11e5-8c34-542476f493a2.jpg" width="210" height="280"></a>
-####明慧期刊在线阅读
+#### ▶明慧期刊在线阅读
 <a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/9"><img src="https://cloud.githubusercontent.com/assets/13546896/9804481/07ca9120-57fc-11e5-9134-fa984cce4ef8.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/11"><img src="https://cloud.githubusercontent.com/assets/13546896/9832927/7d662ac6-5954-11e5-9fa1-40bcf79b3d51.jpg" width="210" height="280"></a>
