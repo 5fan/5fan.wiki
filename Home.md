@@ -32,7 +32,6 @@
 #### ▶ 经典禁篇
 #####[【九评共产党】之一](https://github.com/znianw/video/issues/2) · [之二](https://github.com/znianw/video/issues/3) · [之三](https://github.com/znianw/video/issues/4) · [之四](https://github.com/znianw/video/issues/5) · [之五](https://github.com/znianw/video/issues/9) · [之六](https://github.com/znianw/video/issues/10) · [之七](https://github.com/znianw/video/issues/11) · [之八](https://github.com/znianw/video/issues/12) · [之九](https://github.com/znianw/video/issues/13)
 #####[【真相特刊】毒食品为何屡禁不止？澄清谎言与疑问合集](https://github.com/znianw/video/issues/16)
-<hr></hr>
 #### ▶ 更多精彩禁片请访问「网门」
 <a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="639"></a>
 <hr></hr>
