@@ -7,7 +7,8 @@
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 
 联系QQ： 840330436  |  481045423  |  944416580  欢迎交流
-##### ● [【最新禁闻】中国一周大事解读：全面围剿江 习释强硬信号](https://github.com/znianw/1click/issues/16) 
+##### ● [【最新】中国一周大事解读：全面围剿江 习释强硬信号](https://github.com/znianw/1click/issues/16) 
+##### ● [【专访】葛特曼：活摘器官调查中的那些人与事](https://github.com/znianw/1click/issues/17) 
 #### ▶ 經典禁片（百度盤）
 <a href="http://pan.baidu.com/s/1sjVJh3f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="http://pan.baidu.com/s/1c1j0myc" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12541266/c2dfaa26-c2e2-11e5-91ec-4d8cc37f8173.jpg" width="317"></a>
