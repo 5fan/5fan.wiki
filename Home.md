@@ -13,7 +13,7 @@
 <a href="http://pan.baidu.com/s/1sjVJh3f" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="http://pan.baidu.com/s/1c1j0myc" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12541266/c2dfaa26-c2e2-11e5-91ec-4d8cc37f8173.jpg" width="317"></a>
 <a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="639"  height="228"></a>
-####▶ 禁刊在线阅读（百度盘 ）
+####▶ 禁刊在线阅读
 <a href="https://github.com/znianw/truth/issues/7"><img src="https://cloud.githubusercontent.com/assets/13546896/9702337/d440a0d0-5425-11e5-995c-14d3ad8eb5aa.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/9"><img src="https://cloud.githubusercontent.com/assets/13546896/9804481/07ca9120-57fc-11e5-9134-fa984cce4ef8.jpg" width="210" height="280"></a>
 <a href="https://github.com/znianw/truth/issues/8"><img src="https://cloud.githubusercontent.com/assets/13546896/9707203/97c9f48c-54cd-11e5-8c82-83b4f382e2b9.jpg" width="210" height="280"></a>
