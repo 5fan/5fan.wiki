@@ -18,12 +18,12 @@
 <a href="http://bit.do/weihuo" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="639"  height="228"></a>
 ####▶ 禁刊在线阅读
-<a href="http://bit.do/mingbai-63"><img src="https://cloud.githubusercontent.com/assets/13546896/13414515/7be2ca94-df21-11e5-8e4e-8277fc3305a1.jpg" width="210" height="300"></a>
-<a href="http://bit.do/mingbai-62"><img src="https://cloud.githubusercontent.com/assets/13546896/13414513/7be27e86-df21-11e5-8bf9-850fcbb0af1d.jpg" width="210" height="300"></a>
-<a href="http://bit.do/mingbai-61"><img src="https://cloud.githubusercontent.com/assets/13546896/13414514/7be2966e-df21-11e5-836f-9ad311692817.jpg" width="210" height="300"></a>
 <a href="http://bit.do/zx-78"><img src="https://cloud.githubusercontent.com/assets/13546896/13414728/d10d9124-df22-11e5-842d-0864a75eb218.jpg" width="210" height="300"></a>
 <a href="http://bit.do/zx-77"><img src="https://cloud.githubusercontent.com/assets/13546896/13414727/d105deb6-df22-11e5-8ce2-5a1d11d53f51.jpg" width="210" height="300"></a>
 <a href="http://bit.do/zx-76"><img src="https://cloud.githubusercontent.com/assets/13546896/13414726/d1049ede-df22-11e5-9a6f-70609d1f0cf5.jpg" width="210" height="300"></a>
+<a href="http://bit.do/mingbai-63"><img src="https://cloud.githubusercontent.com/assets/13546896/13414515/7be2ca94-df21-11e5-8e4e-8277fc3305a1.jpg" width="210" height="300"></a>
+<a href="http://bit.do/mingbai-62"><img src="https://cloud.githubusercontent.com/assets/13546896/13414513/7be27e86-df21-11e5-8bf9-850fcbb0af1d.jpg" width="210" height="300"></a>
+<a href="http://bit.do/mingbai-61"><img src="https://cloud.githubusercontent.com/assets/13546896/13414514/7be2966e-df21-11e5-836f-9ad311692817.jpg" width="210" height="300"></a>
 #### ▶ 禁闻快览
 ##### ● [江泽民的贪腐治军](https://github.com/znianw/video/issues/17) ● [“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8) ● [【特稿】中共亡党危机](https://github.com/znianw/video/issues/7) 
 ##### ● [【特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1) ● [天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)  
