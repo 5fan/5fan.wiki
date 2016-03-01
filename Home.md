@@ -16,7 +16,7 @@
 <a href="http://bit.do/lvcheng" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/12541266/c2dfaa26-c2e2-11e5-91ec-4d8cc37f8173.jpg" width="317"></a>
 <a href="http://bit.do/weihuo" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="http://pan.baidu.com/s/1bnAztrL" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/11157494/b217fbd6-8a1f-11e5-8a03-2093bd249e0c.jpg" width="639"  height="228"></a>
-####▶ 明慧周刊 · 免费高速在线阅读
+####▶ 明慧期刊 · 免费高速在线阅读
 <a href="http://bit.do/zx-78"><img src="https://cloud.githubusercontent.com/assets/13546896/13414728/d10d9124-df22-11e5-842d-0864a75eb218.jpg" width="210" height="300"></a>
 <a href="http://bit.do/zx-77"><img src="https://cloud.githubusercontent.com/assets/13546896/13414727/d105deb6-df22-11e5-8ce2-5a1d11d53f51.jpg" width="210" height="300"></a>
 <a href="http://bit.do/zx-76"><img src="https://cloud.githubusercontent.com/assets/13546896/13414726/d1049ede-df22-11e5-9a6f-70609d1f0cf5.jpg" width="210" height="300"></a>
