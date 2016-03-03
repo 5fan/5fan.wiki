@@ -18,8 +18,8 @@
 <a href="http://bit.do/weihuo" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10943252/a8a86968-82e1-11e5-8200-326465c31df3.jpg" width="317"></a>
 <a href="https://github.com/znianw/truth/issues/13" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/13417842/70b980a6-df3d-11e5-9d50-871a61e03822.jpg" width="639"></a>
 ####▶ 明慧期刊 · 免费高速在线阅读
-<a href="https://d1zsng9cxdrwyc.cloudfront.net/MH/tekan/sjhk.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13498920/f69361fe-e129-11e5-9bcd-03a92145a921.jpg" width="156"></a>
-<a href="https://d1zsng9cxdrwyc.cloudfront.net/MH/tekan/zyklmnm.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13498901/d9d40dac-e129-11e5-9171-42ad3ee3aea7.jpg" width="156"></a>
+<a href="https://d1zsng9cxdrwyc.cloudfront.net/MH/tekan/sjhk.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13498920/f69361fe-e129-11e5-9bcd-03a92145a921.jpg" width="156" height="230"></a>
+<a href="https://d1zsng9cxdrwyc.cloudfront.net/MH/tekan/zyklmnm.pdf"><img src="https://cloud.githubusercontent.com/assets/13546896/13498901/d9d40dac-e129-11e5-9171-42ad3ee3aea7.jpg" width="156" height="230"></a>
 
 
 <a href="http://bit.do/zx-78"><img src="https://cloud.githubusercontent.com/assets/13546896/13414728/d10d9124-df22-11e5-842d-0864a75eb218.jpg" width="210" height="300"></a>
