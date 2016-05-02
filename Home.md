@@ -35,14 +35,13 @@
 <a href="http://bit.do/tchf-105"><img src="https://cloud.githubusercontent.com/assets/13546896/13414864/f50a8e96-df23-11e5-9fff-e3b3b95aef6a.jpg" width="210" height="300"></a>
 <a href="http://bit.do/tchf-104"><img src="https://cloud.githubusercontent.com/assets/13546896/13414867/f6fbacda-df23-11e5-845a-099c9767d171.jpg" width="210" height="300" ></a>
 <a href="http://bit.do/tchf-103"><img src="https://cloud.githubusercontent.com/assets/13546896/13414873/f8700002-df23-11e5-9f03-ff0ff3b610c0.jpg" width="210" height="300"></a>
+#### ▶ 我要三退 
+<div align="center"><a href="https://d8lpk5oj15fw9.cloudfront.net/ogST.aspx"><img src="https://cloud.githubusercontent.com/assets/13546896/14969643/6736f704-1091-11e6-953e-d3b55b4ff291.jpg" width="700"></a>
 #### ▶ 禁闻快览
 ##### ● [江泽民的贪腐治军](https://github.com/znianw/video/issues/17) ● [“擒贼先擒王 抓捕江泽民”系列报导](https://github.com/znianw/video/issues/8) ● [【特稿】中共亡党危机](https://github.com/znianw/video/issues/7) 
 ##### ● [【特稿】中共卖国·大好河山拱手送人·史上最大卖国政权](https://github.com/znianw/video/issues/1) ● [天津大爆炸真相探秘](https://github.com/znianw/video/issues/15)  
 ##### ● [【九评共产党】之一](https://github.com/znianw/video/issues/2) · [之二](https://github.com/znianw/video/issues/3) · [之三](https://github.com/znianw/video/issues/4) · [之四](https://github.com/znianw/video/issues/5) · [之五](https://github.com/znianw/video/issues/9) · [之六](https://github.com/znianw/video/issues/10) · [之七](https://github.com/znianw/video/issues/11) · [之八](https://github.com/znianw/video/issues/12) · [之九](https://github.com/znianw/video/issues/13)
 ##### ● [【独家】揭秘中共庞大系统专窃西方机密](https://github.com/znianw/video/issues/14) ● [【独家】沈阳陆军总院实习医生亲历活摘器官](https://github.com/znianw/video/issues/6)
-#### ▶ 更多精彩禁片请访问「网门」
-<a href="https://github.com/ogate/ogate/blob/master/README.md" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/10863846/308fd338-7faf-11e5-9cad-bd2efe947e06.jpg" width="639"></a>
-<hr></hr>
 #### 持续翻墙方法
 - 收藏本站  `https://Git.io/51`
 - 邮箱索取 `51@555111.info` 发送一封任意主题的空白信至该邮箱，即可收到最新版翻墙软件。若使用国内邮箱无法收到回信，请用海外邮箱再试一次，肯定能收到。
