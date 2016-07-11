@@ -6,7 +6,7 @@
 <a href="http://git.io/2S1IBQ" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8963614/a7cea12a-35fb-11e5-8285-2c052e5ea386.jpg" width="200"  height="60"  hspace= 15></a>
 <a href="https://git.io/fgp" target="_blank"><img src="https://cloud.githubusercontent.com/assets/13546896/8962833/542b236c-35f7-11e5-9b6b-5ecef4e6a46e.jpg" width="200"  height="60" ></a></p>
 
-如有疑问请联系QQ &nbsp; 840330436 &nbsp;&nbsp; ✪ &nbsp;&nbsp; 481045423 &nbsp;&nbsp; ✪ &nbsp;&nbsp; 944416580  欢迎交流
+如有疑问请联系QQ &nbsp; 2631264995 &nbsp;&nbsp; ✪ &nbsp;&nbsp; 微信:152968657 &nbsp;&nbsp;  欢迎交流
 ##### ● [美国343号决议案背后的血与泪：九个疑似活摘器官受害者案例](https://github.com/5fan/88/issues/26) 
 ##### ● [中共强摘器官曝光10年 国际议案谴责不断](https://github.com/5fan/88/issues/27)
 ##### ● [【诉江大潮】河北保定2370人签名支持控告江泽民](https://github.com/5fan/88/issues/28)
